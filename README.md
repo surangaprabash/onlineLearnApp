@@ -506,3 +506,19 @@ db.dropDatabase()
 
 - Backend logs appear in the terminal running npm run dev
 - Frontend logs can be viewed in browser developer tools or terminal
+
+
+## Features
+- User Authentication (JWT)
+- Role-based Access (Student/Instructor)
+- Course Management CRUD
+- Student Enrollment System
+- AI-Powered Course Recommendations
+- Mobile Responsive Design
+
+## Tech Stack
+- Frontend: React Native, Expo Router
+- Backend: Node.js, Express.js
+- Database: MongoDB with Mongoose
+- AI: OpenAI GPT-3.5 API
+- Authentication: JWT, bcryptjs
